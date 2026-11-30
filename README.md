@@ -26,6 +26,18 @@ The application pairs a reader-facing mobile app with a private publishing syste
 
 📲 **[Get AaradhanaSetu on Apple Store](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)**
 
+## Preview of version 1.2.0
+
+Plan a puja for a future date, find local day and night Choghadiya, filter for Shubh or Amrut, and browse the Gujarati year. Choose a city, a village or a map pin. Published festival profiles bring greetings, artwork, related reading and optional reminders to Home.
+
+The Explore guide introduces Daily Darshan, Jaap, Panchang, PDFs and audio. Share Darshan and gallery images, a devotional reading or listening recommendation, selected Panchang timings, or a personal Jaap milestone. Cards come in square and Story sizes. Add a message for the recipient or an inscription on a greeting card. Chant and mala totals can be included independently.
+
+| Explore the app | Share Daily Darshan | Recommend a devotional PDF |
+| --- | --- | --- |
+| <img src="assets/1.2.0/ios/05-feature-guide.png" width="210" alt="Explore guide introducing Panchang" /> | <img src="assets/1.2.0/ios/01-darshan-story.png" width="210" alt="Daily Darshan prepared as a Story card" /> | <img src="assets/1.2.0/android/06-pdf-recommendation.png" width="210" alt="Ganpati Aarti PDF recommendation card" /> |
+
+[Browse the iPhone screenshots](assets/1.2.0/ios/) · [Browse the Android screenshots](assets/1.2.0/android/)
+
 ## Watch the product
 
 ▶️ **[Watch the full iPhone walkthrough](demo/AaradhanaSetu-iOS-1.0-physical-device-walkthrough.mp4)** · 2 min
