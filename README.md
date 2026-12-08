@@ -155,7 +155,7 @@ The useful lesson was not “AI wrote an app.” It was that disciplined AI coll
 ## Delivery status
 
 - Version 1.2.0 is available on Google Play and the App Store. Android uses version code 8 and iOS uses build 3.
-- The signed 1.3.0 builds are prepared for store review. The owner tested the Android candidate on a phone, and the preview galleries show the new features on a physical iPhone and an Android emulator.
+- Version 1.3.0 has been submitted to both stores. iOS build 16 is waiting for App Review, and Android version code 9 is in Google Play review. The preview galleries show the new features on a physical iPhone and an Android emulator.
 - During a catalogue database outage, the service can use a private R2 snapshot of eligible content to issue fresh short-lived PDF and audio links. Saved files remain available offline.
 - Catalogue, imagery, and metadata can continue to evolve through the controlled publishing workflow without forcing existing users to install a new mobile binary.
 
