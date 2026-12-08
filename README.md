@@ -26,7 +26,17 @@ The application pairs a reader-facing mobile app with a private publishing syste
 
 📲 **[Get AaradhanaSetu on Apple Store](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)**
 
-## Preview of version 1.2.0
+## Version 1.3.0 preview
+
+The next release adds a month grid and agenda for devotional dates, links calendar days to local Panchang, and lets readers set local reminders. Mandir Mode keeps the full Darshan artwork visible inside a shrine chosen to fit the photo. Browse Sanskrit and mixed-language reading, or see the size of the PDF and audio library before saving it for offline use.
+
+| Devotional calendar | Festival agenda | Mandir Mode |
+| --- | --- | --- |
+| <img src="assets/1.3.0/ios/01-devotional-calendar.png" width="210" alt="December devotional calendar month grid with tithi and festival markers" /> | <img src="assets/1.3.0/android/02-calendar-agenda.png" width="210" alt="Android festival agenda showing Gita Jayanti details" /> | <img src="assets/1.3.0/ios/03-mandir-mode.png" width="210" alt="Shri Ganesh in Mandir Mode with its screen-awake countdown" /> |
+
+[Browse the 1.3.0 iPhone preview](assets/1.3.0/ios/) · [Browse the 1.3.0 Android preview](assets/1.3.0/android/)
+
+## Version 1.2.0
 
 Plan a puja for a future date, find local day and night Choghadiya, filter for Shubh or Amrut, and browse the Gujarati year. Choose a city, a village or a map pin. Published festival profiles bring greetings, artwork, related reading and optional reminders to Home.
 
@@ -136,9 +146,9 @@ The useful lesson was not “AI wrote an app.” It was that disciplined AI coll
 
 ## Delivery status
 
-- [Version 1.0.4 is publicly available on Google Play](https://play.google.com/store/apps/details?id=io.github.iamrajshah.aaradhanasetu). It includes Multi-Jaap, optional Daily Darshan reminders, automatic refresh of updated offline PDFs, content-problem reporting, and the relationship-aware Darshan experience described above.
-- Android 1.0.5 is the next verified candidate. It adds remotely managed Festival collections; it is not presented here as live until its signed bundle is uploaded and rolled out through Google Play.
-- [AaradhanaSetu is publicly available on the App Store for iPhone and iPad](https://apps.apple.com/us/app/aaradhanasetu/id6828031500). The full iPhone walkthrough linked above was captured from version 1.0 on a physical iPhone.
+- Version 1.2.0 is available on Google Play and the App Store. Android uses version code 8 and iOS uses build 3.
+- Version 1.3.0 is in device testing. The gallery above shows the candidate on a physical iPhone and an Android emulator.
+- Published PDFs and audio now have a backup authorization path during temporary catalogue database outages. Previously downloaded files remain available offline.
 - Catalogue, imagery, and metadata can continue to evolve through the controlled publishing workflow without forcing existing users to install a new mobile binary.
 
 ## Why the source repository is private
