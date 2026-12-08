@@ -16,7 +16,7 @@
 
 ## The product
 
-AaradhanaSetu brings Daily Darshan, deity-led discovery, devotional galleries, a multilingual PDF library, offline reading, favourites, recent history, and independent Multi-Jaap counters into one calm mobile experience. It is designed for people who may have intermittent connectivity, prefer familiar language choices, and want devotion without a crowded content feed.
+AaradhanaSetu brings Daily Darshan, deity-led galleries, local Panchang, a multilingual PDF and audio library, and independent Multi-Jaap counters into one mobile app. Readers can keep PDFs and eligible recordings available offline, organize audio into personal playlists, and return to favourites and recently opened items.
 
 The application pairs a reader-facing mobile app with a private publishing system. Approved editors can manage localized titles, document versions, deity imagery, ordering, publication status, and time-bound festival collections without shipping a new app release for every catalogue change.
 
@@ -28,11 +28,17 @@ The application pairs a reader-facing mobile app with a private publishing syste
 
 ## Version 1.3.0 preview
 
-The next release adds a month grid and agenda for devotional dates, links calendar days to local Panchang, and lets readers set local reminders. Mandir Mode keeps the full Darshan artwork visible inside a shrine chosen to fit the photo. Browse Sanskrit and mixed-language reading, or see the size of the PDF and audio library before saving it for offline use.
+The 1.3.0 candidate adds a devotional calendar with month and agenda views for tithi and festivals. Readers can open a day's local Panchang and set a reminder for a date and time they choose. Mandir Mode fits each Darshan photo inside a shrine frame and keeps the display awake during a timed session.
+
+The library adds Sanskrit and mixed-language filters. Bulk offline saving shows the estimated size of PDFs and eligible recordings before download, with pause and resume controls. Home controls adapt to larger text, and Android Back returns to the originating view from the calendar, reader, audio player, and Mandir Mode.
 
 | Devotional calendar | Festival agenda | Mandir Mode |
 | --- | --- | --- |
 | <img src="assets/1.3.0/ios/01-devotional-calendar.png" width="210" alt="December devotional calendar month grid with tithi and festival markers" /> | <img src="assets/1.3.0/android/02-calendar-agenda.png" width="210" alt="Android festival agenda showing Gita Jayanti details" /> | <img src="assets/1.3.0/ios/03-mandir-mode.png" width="210" alt="Shri Ganesh in Mandir Mode with its screen-awake countdown" /> |
+
+| Sanskrit and Hindi reading | Offline library estimates |
+| --- | --- |
+| <img src="assets/1.3.0/ios/04-sanskrit-and-hindi.png" width="210" alt="Library filtered to Sanskrit and Hindi PDFs" /> | <img src="assets/1.3.0/android/05-save-library-offline.png" width="210" alt="Estimated download sizes for PDFs and audio in the offline library" /> |
 
 [Browse the 1.3.0 iPhone preview](assets/1.3.0/ios/) · [Browse the 1.3.0 Android preview](assets/1.3.0/android/)
 
@@ -109,6 +115,8 @@ Gujarati, Marathi, Hindi, and English are first-class interface choices, with do
 - A multilingual Ionic React application packaged for Android and iOS through Capacitor.
 - Daily Darshan, optional local reminders, deity relationships, devotional galleries, image saving, and independent Multi-Jaap progress.
 - An offline-first library with starter content, verified downloads, automatic refresh of updated PDFs, favourites, recently opened items, and a PDF reader with a simple content-correction report.
+- A devotional audio library with native playback controls, personal playlists, and offline listening.
+- Local Panchang with day and night Choghadiya, upcoming times, Vikram Samvat year browsing, and share cards for Darshan, devotional recommendations, local timings, and Jaap milestones.
 - Remote catalogue synchronization with checksums and immutable content versions.
 - A private React publishing portal for localized metadata, PDFs, imagery, visibility, and ordering.
 - A staged publishing workflow where editors can upload and verify a new PDF version, keep the current version live, preview the draft, and publish only when it is approved.
@@ -116,7 +124,7 @@ Gujarati, Marathi, Hindi, and English are first-class interface choices, with do
 - A PDF Studio for reusable devotional layouts, manual page insertion, title/subtitle compositions, and per-page image shape and sizing controls.
 - Cloudflare Workers APIs backed by D1 metadata and private R2 object storage.
 - Short-lived delivery authorization so private documents are not exposed as permanent public URLs.
-- Public privacy and support pages plus an Android release workflow.
+- Public privacy and support pages plus signed release workflows and upgrade checks for Android and iOS.
 
 ## Product decisions that mattered
 
@@ -147,8 +155,8 @@ The useful lesson was not “AI wrote an app.” It was that disciplined AI coll
 ## Delivery status
 
 - Version 1.2.0 is available on Google Play and the App Store. Android uses version code 8 and iOS uses build 3.
-- Version 1.3.0 is in device testing. The gallery above shows the candidate on a physical iPhone and an Android emulator.
-- Published PDFs and audio now have a backup authorization path during temporary catalogue database outages. Previously downloaded files remain available offline.
+- The signed 1.3.0 builds are prepared for store review. The owner tested the Android candidate on a phone, and the preview galleries show the new features on a physical iPhone and an Android emulator.
+- During a catalogue database outage, the service can use a private R2 snapshot of eligible content to issue fresh short-lived PDF and audio links. Saved files remain available offline.
 - Catalogue, imagery, and metadata can continue to evolve through the controlled publishing workflow without forcing existing users to install a new mobile binary.
 
 ## Why the source repository is private
