@@ -26,9 +26,9 @@ The application pairs a reader-facing mobile app with a private publishing syste
 
 📲 **[Get AaradhanaSetu on Apple Store](https://apps.apple.com/us/app/aaradhanasetu/id6828031500)**
 
-## Version 1.3.0 preview
+## Version 1.3.0
 
-The 1.3.0 candidate adds a devotional calendar with month and agenda views for tithi and festivals. Readers can open a day's local Panchang and set a reminder for a date and time they choose. Mandir Mode fits each Darshan photo inside a shrine frame and keeps the display awake during a timed session.
+Version 1.3.0 adds a devotional calendar with month and agenda views for tithi and festivals. Readers can open a day's local Panchang and set a reminder for a date and time they choose. Mandir Mode fits each Darshan photo inside a shrine frame and keeps the display awake during a timed session.
 
 The library adds Sanskrit and mixed-language filters. Bulk offline saving shows the estimated size of PDFs and eligible recordings before download, with pause and resume controls. Home controls adapt to larger text, and Android Back returns to the originating view from the calendar, reader, audio player, and Mandir Mode.
 
@@ -40,11 +40,11 @@ The library adds Sanskrit and mixed-language filters. Bulk offline saving shows 
 | --- | --- |
 | <img src="assets/1.3.0/ios/04-sanskrit-and-hindi.png" width="210" alt="Library filtered to Sanskrit and Hindi PDFs" /> | <img src="assets/1.3.0/android/05-save-library-offline.png" width="210" alt="Estimated download sizes for PDFs and audio in the offline library" /> |
 
-[Browse the 1.3.0 iPhone preview](assets/1.3.0/ios/) · [Browse the 1.3.0 Android preview](assets/1.3.0/android/)
+[Browse the 1.3.0 iPhone screenshots](assets/1.3.0/ios/) · [Browse the 1.3.0 Android screenshots](assets/1.3.0/android/)
 
 ## Version 1.2.0
 
-Plan a puja for a future date, find local day and night Choghadiya, filter for Shubh or Amrut, and browse the Gujarati year. Choose a city, a village or a map pin. Published festival profiles bring greetings, artwork, related reading and optional reminders to Home.
+Version 1.2.0 shipped as Android version code 8 and iOS build 3. It introduced local day and night Choghadiya, filters for Shubh and Amrut, and Gujarati year browsing. Choose a city, a village or a map pin to plan a puja for a future date. Published festival profiles bring greetings, artwork, related reading and optional reminders to Home.
 
 The Explore guide introduces Daily Darshan, Jaap, Panchang, PDFs and audio. Share Darshan and gallery images, a devotional reading or listening recommendation, selected Panchang timings, or a personal Jaap milestone. Cards come in square and Story sizes. Add a message for the recipient or an inscription on a greeting card. Chant and mala totals can be included independently.
 
@@ -154,8 +154,7 @@ The useful lesson was not “AI wrote an app.” It was that disciplined AI coll
 
 ## Delivery status
 
-- Version 1.2.0 is available on Google Play and the App Store. Android uses version code 8 and iOS uses build 3.
-- Version 1.3.0 has been submitted to both stores. iOS build 16 is waiting for App Review, and Android version code 9 is in Google Play review. The preview galleries show the new features on a physical iPhone and an Android emulator.
+- Version 1.3.0 is live on Google Play (version code 9, released December 8, 2026) and the App Store (build 16, released December 9, 2026).
 - During a catalogue database outage, the service can use a private R2 snapshot of eligible content to issue fresh short-lived PDF and audio links. Saved files remain available offline.
 - Catalogue, imagery, and metadata can continue to evolve through the controlled publishing workflow without forcing existing users to install a new mobile binary.
 

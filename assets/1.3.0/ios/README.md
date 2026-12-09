@@ -1,6 +1,6 @@
-# AaradhanaSetu 1.3.0 iPhone preview
+# AaradhanaSetu 1.3.0 iPhone screenshots
 
-Captured on a physical iPhone 17 Pro running development build 16 with the release candidate’s web assets. The original PNG files are 1206 × 2622. The version is in device testing.
+Captured on an iPhone 17 Pro running development build 16 with the same web assets as the release build. The original PNG files are 1206 × 2622.
 
 | Screen | Screenshot |
 | --- | --- |

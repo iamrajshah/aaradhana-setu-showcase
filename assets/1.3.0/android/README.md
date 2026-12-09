@@ -1,6 +1,6 @@
-# AaradhanaSetu 1.3.0 Android preview
+# AaradhanaSetu 1.3.0 Android screenshots
 
-Captured on the Pixel 5 emulator running the 1.3.0 code 9 candidate. The PNG files are 1080 × 1920. The version is in device testing.
+Captured on a Pixel 5 emulator running a 1.3.0 test build with version code 9. The PNG files are 1080 × 1920.
 
 | Screen | Screenshot |
 | --- | --- |
